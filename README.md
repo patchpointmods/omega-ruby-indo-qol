@@ -2,7 +2,7 @@
 
 <h1 align="center">Omega Ruby — Bahasa Indonesia + QoL</h1>
 
-<p align="center">Omega Ruby dalam Bahasa Indonesia, lengkap sama QoL dan pilihan 60FPS atau 30FPS normal.</p>
+<p align="center">Omega Ruby dalam Bahasa Indonesia, lengkap sama QoL dan pilihan 60FPS atau 30FPS normal. Ada juga versi English (QoL saja, teks tetap English).</p>
 
 <p align="center">
   <img src="https://img.shields.io/badge/release-v1.0-7C1D2E" alt="Release v1.0">
@@ -38,8 +38,9 @@ Screenshot:
 
 - Teks Bahasa Indonesia
 - QoL biar mainnya lebih enak
+- Versi English juga ada, QoL saja dan teks game tetap English
 - Pilihan package 60FPS dan 30FPS normal
-- Package Azahar dan Luma CFW
+- Package Azahar dan Luma CFW, total delapan package
 
 ## Note
 
