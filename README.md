@@ -1,5 +1,58 @@
-# Pokémon Omega Ruby — Bahasa Indonesia + QoL + 60FPS
+<p align="center"><img src="https://patchpoint.pages.dev/assets/logo.svg" width="120" alt="Patchpoint"></p>
 
-Pokémon Omega Ruby Bahasa Indonesia + QoL + 60FPS (update v1.4) — free fan-made mod by Patchpoint.
+<h1 align="center">Omega Ruby — Bahasa Indonesia + QoL</h1>
 
-Download mod-nya di halaman Releases. Proyek penggemar, tidak terafiliasi dengan Nintendo. Gratis selamanya — kalau ada yang menjualnya, berarti ketipu.
+<p align="center">Omega Ruby dalam Bahasa Indonesia, lengkap sama QoL dan pilihan 60FPS atau 30FPS normal.</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/release-v1.0-7C1D2E" alt="Release v1.0">
+  <img src="https://img.shields.io/badge/platform-3DS %7C Azahar %7C Luma-0E7C7B" alt="Platform">
+  <img src="https://img.shields.io/badge/mod-gratis-0E0E10" alt="Mod gratis">
+  <a href="https://trakteer.id/patchpoint"><img src="https://img.shields.io/badge/Trakteer-Traktir%20Cendol-red" alt="Traktir Cendol"></a>
+</p>
+
+<p align="center">
+  <a href="https://patchpoint.pages.dev/mods/omega-ruby">Website</a> ·
+  <a href="https://github.com/patchpointmods/omega-ruby-indo-qol/releases">Download</a> ·
+  <a href="https://trakteer.id/patchpoint">Trakteer</a>
+</p>
+
+Screenshot:
+
+<p align="center">
+<img src="https://patchpoint.pages.dev/assets/oras-shot-1.webp" width="24%" alt="Screenshot">
+<img src="https://patchpoint.pages.dev/assets/oras-shot-2.webp" width="24%" alt="Screenshot">
+<img src="https://patchpoint.pages.dev/assets/oras-shot-3.webp" width="24%" alt="Screenshot">
+<img src="https://patchpoint.pages.dev/assets/oras-shot-4.webp" width="24%" alt="Screenshot">
+</p>
+
+## Yang perlu disiapkan
+
+- Wajib update v1.4. Versi lain nggak didukung.
+- Backup save dulu sebelum pasang.
+- Isinya file mod saja, siapkan file game sendiri ya.
+
+## Isinya
+
+- Teks Bahasa Indonesia
+- QoL biar mainnya lebih enak
+- Pilihan package 60FPS dan 30FPS normal
+- Package Azahar dan Luma CFW
+
+## Note
+
+- Mod gratis, yang beli berarti ketipu.
+- Fan-made, nggak terafiliasi sama publisher atau developer aslinya.
+- Pakai copy game punyamu sendiri, tanpa ROM.
+
+<details>
+<summary>Ketentuan reuse</summary>
+
+- Mod gratis, yang beli berarti ketipu.
+- Pakai copy game sendiri, tanpa ROM.
+- Boleh modif buat dipakai sendiri.
+- Fan-made, nggak terafiliasi sama publisher atau developer aslinya.
+
+</details>
+
+— Patchpoint
