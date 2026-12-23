@@ -9,12 +9,14 @@
   <img src="https://img.shields.io/badge/platform-3DS %7C Azahar %7C Luma-0E7C7B" alt="Platform">
   <img src="https://img.shields.io/badge/mod-gratis-0E0E10" alt="Mod gratis">
   <a href="https://trakteer.id/patchpoint"><img src="https://img.shields.io/badge/Trakteer-Traktir%20Cendol-red" alt="Traktir Cendol"></a>
+  <a href="https://www.facebook.com/share/1CXNeR8CGp/"><img src="https://img.shields.io/badge/Facebook-Fanpage-1877F2?logo=facebook&logoColor=white" alt="Fanpage Facebook"></a>
 </p>
 
 <p align="center">
   <a href="https://patchpoint.pages.dev/mods/omega-ruby">Website</a> ·
   <a href="https://github.com/patchpointmods/omega-ruby-indo-qol/releases">Download</a> ·
-  <a href="https://trakteer.id/patchpoint">Trakteer</a>
+  <a href="https://trakteer.id/patchpoint">Trakteer</a> ·
+  <a href="https://www.facebook.com/share/1CXNeR8CGp/">Fanpage</a>
 </p>
 
 Screenshot:
